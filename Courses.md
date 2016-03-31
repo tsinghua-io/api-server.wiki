@@ -7,7 +7,7 @@
     "name": "媒体与认知", 
     "credit": 2, 
     "hour": 32, 
-    "description": "  与人类视听觉感知密切相关的图像、语音和文本（语言）信息……", 
+    "description": "  与人类视听觉感知密切相关的图像、语音和文本（语言）信息...", 
     "time_locations": [
         {
             "weeks": "全周"
