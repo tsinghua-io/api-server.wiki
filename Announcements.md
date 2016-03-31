@@ -12,3 +12,7 @@
     "body": "同学们好！\n<div><br/></div>\n..."
 }
 ```
+
+## 课程公告
+
+    GET /courses/{id}/announcements
