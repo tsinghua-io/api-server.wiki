@@ -7,7 +7,7 @@
     "class": "无36"  // 班级
     "gender": "男"  // 性别
     "email": "lisihan969@gmail.com"  // 邮箱
-    "phone": ""  // 电话
+    "phone": "18812345678"  // 电话
 }
 ```
 
