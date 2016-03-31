@@ -1,6 +1,6 @@
-# [API Reference]
+# API Reference
 
-[概览](https://github.com/tsinghua-io/api-server/wiki/概览)
+## [概览](https://github.com/tsinghua-io/api-server/wiki/概览)
 
 # 资源
 
