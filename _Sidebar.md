@@ -1,4 +1,6 @@
-# API Reference
+# API Server
+
+- [主页](https://github.com/tsinghua-io/api-server/wiki)
 
 ## [概览](https://github.com/tsinghua-io/api-server/wiki/概览)
 
